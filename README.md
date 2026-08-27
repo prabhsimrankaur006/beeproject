@@ -1,0 +1,78 @@
+﻿# StudyHub
+# 📚 StudyHub
+
+**StudyHub** is a personal student workspace designed to help students organize their academic life in one place.
+
+## ✨ Features
+
+* 📝 **Notes** — Keep study notes organized and accessible.
+* ✅ **Task Management** — Add and manage academic tasks and to-dos.
+* 📅 **Study Planning** — Organize your study schedule efficiently.
+* 🎯 **Progress Tracking** — Keep track of your learning progress.
+* 🌙 **Dark Mode** — Switch between light and dark themes.
+* 📱 **Responsive Design** — Works across desktop, tablet, and mobile devices.
+* 🎨 **Clean UI** — Simple and student-friendly interface.
+
+## 🛠️ Technologies Used
+
+* HTML5
+* CSS3
+* JavaScript
+* Responsive Web Design
+* Local Storage
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Kanan066/StudyHub.git
+```
+
+### 2. Open the project
+
+```bash
+cd StudyHub
+```
+
+### 3. Run the project
+
+Open `index.html` in your browser.
+
+For the best experience, you can also use the **Live Server** extension in VS Code.
+
+## 📂 Project Structure
+
+```text
+StudyHub/
+│
+├── index.html
+├── style.css
+├── script.js
+├── images/
+└── README.md
+```
+
+## 🎯 Purpose
+
+StudyHub was created to provide students with a simple digital workspace where they can organize their studies, manage tasks, and track their academic progress without needing multiple applications.
+
+## 🔮 Future Improvements
+
+* AI-powered study assistance
+* Pomodoro timer
+* Calendar integration
+* Exam countdowns
+* Cloud data synchronization
+* User authentication
+* Personalized study analytics
+
+## 👩‍💻 Author
+
+**Kanan**
+
+GitHub: [Kanan066](https://github.com/Kanan066)
+
+---
+
+⭐ If you find StudyHub useful, consider giving the repository a star!

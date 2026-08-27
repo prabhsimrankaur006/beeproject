@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StudyHub | Sign Up</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="signup.css" />
+  </head>
+  <body class="signup-page">
+    <div class="signup-shell">
+      <section class="signup-visual" aria-label="Stationery illustration area">
+        <div class="blob blob-one"></div>
+        <div class="blob blob-two"></div>
+        <div class="decor decor-star star-one">✦</div>
+        <div class="decor decor-star star-two">✦</div>
+        <div class="decor decor-leaf leaf-one">❋</div>
+        <div class="decor decor-leaf leaf-two">❋</div>
+        <div class="decor decor-note note-one"></div>
+        <div class="decor decor-note note-two"></div>
+        <div class="stationery-scene">
+          <div class="laptop"></div>
+          <div class="calendar"></div>
+          <div class="mug"></div>
+          <div class="books"></div>
+          <div class="pencil-set"></div>
+          <div class="paperclip"></div>
+          <div class="sticky"></div>
+        </div>
+      </section>
+
+      <section class="signup-card" aria-label="Sign up form">
+        <div class="signup-card__top">
+          <a href="index.html" class="brand" aria-label="StudyHub home">
+            <img src="assets/images/studyhub-logo-dark-text.svg" alt="StudyHub Logo">
+          </a>
+          <h1>Create Your StudyHub Account</h1>
+          <p>Start organizing your studies with one workspace.</p>
+        </div>
+
+        <form class="signup-form" id="signupForm" novalidate>
+          <div class="form-row two-col">
+            <label class="input-group">
+              <span>Full Name</span>
+              <div class="input-box">
+                <span class="input-icon">✎</span>
+                <input id="signupName" name="name" type="text" autocomplete="name" placeholder="Ava Patel" required />
+              </div>
+            </label>
+            <label class="input-group">
+              <span>College / University</span>
+              <div class="input-box">
+                <span class="input-icon">🏛</span>
+                <input id="signupUniversity" name="university" type="text" autocomplete="organization" placeholder="University Name" required />
+              </div>
+            </label>
+          </div>
+
+          <div class="form-row two-col">
+            <label class="input-group">
+              <span>Course / Branch</span>
+              <div class="input-box">
+                <span class="input-icon">📚</span>
+                <input id="signupCourse" name="course" type="text" autocomplete="organization-title" placeholder="Computer Science" required />
+              </div>
+            </label>
+            <label class="input-group">
+              <span>Semester</span>
+              <div class="input-box">
+                <span class="input-icon">🗓</span>
+                <input id="signupSemester" name="semester" type="text" placeholder="5th Semester" required />
+              </div>
+            </label>
+          </div>
+
+          <label class="input-group">
+            <span>Email Address</span>
+            <div class="input-box">
+              <span class="input-icon">✉</span>
+              <input id="signupEmail" name="email" type="email" list="savedEmails" autocomplete="email" placeholder="you@example.com" required />
+            </div>
+          </label>
+
+          <div class="form-row two-col">
+            <label class="input-group">
+              <span>Create Password</span>
+              <div class="input-box">
+                <span class="input-icon">🔒</span>
+                <input id="signupPassword" name="password" type="password" autocomplete="new-password" placeholder="Create a password" required />
+              </div>
+            </label>
+            <label class="input-group">
+              <span>Confirm Password</span>
+              <div class="input-box">
+                <span class="input-icon">🔐</span>
+                <input id="signupConfirmPassword" name="confirmPassword" type="password" autocomplete="new-password" placeholder="Confirm password" required />
+              </div>
+            </label>
+          </div>
+
+          <label class="checkbox-row">
+            <input id="signupTerms" name="terms" type="checkbox" required />
+            <span>I agree to the Terms & Conditions</span>
+          </label>
+
+          <a href="index.html" id="signupSubmit" class="btn btn-primary">Create Account</a>
+        </form>
+        <datalist id="savedEmails"></datalist>
+        <p class="auth-message" id="signupMessage" role="status" aria-live="polite"></p>
+
+        <div class="divider"><span>OR</span></div>
+
+        <div class="social-login">
+          <a href="#" class="social-btn">Sign up with Google</a>
+          <a href="#" class="social-btn">Sign up with Microsoft</a>
+          <a href="#" class="social-btn">Sign up with Apple</a>
+        </div>
+
+        <p class="signup-text">
+          Already have an account? <a href="login.html" class="text-link">Login</a>
+        </p>
+      </section>
+    </div>
+  </body>
+  <script src="auth.js"></script>
+</html>

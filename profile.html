@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyHub | My Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="profile-page.css">
+</head>
+<body>
+  <main class="profile-page">
+    <header class="profile-page-header">
+      <a href="index.html" class="profile-brand" aria-label="Back to StudyHub dashboard">
+        <img src="assets/images/studyhub-logo.svg" alt="StudyHub Logo">
+      </a>
+      <a href="index.html" class="back-link">← Dashboard</a>
+    </header>
+
+    <section class="profile-hero" aria-labelledby="profilePageTitle">
+      <div class="profile-hero-copy">
+        <p class="eyebrow">Personal workspace</p>
+        <h1 id="profilePageTitle">Your study profile</h1>
+        <p class="profile-intro">Keep your details current and see how your learning rhythm is building.</p>
+      </div>
+      <div class="profile-hero-mark" aria-hidden="true">✦</div>
+    </section>
+
+    <section class="profile-layout">
+      <article class="profile-card identity-card">
+        <div class="section-heading">
+          <div><p class="eyebrow">Identity</p><h2>About you</h2></div>
+          <span class="status-dot" aria-label="Profile active"></span>
+        </div>
+        <div class="avatar-editor">
+          <div class="profile-avatar-page" id="pageAvatar">S</div>
+          <div>
+            <h3 id="pageName">Student</h3>
+            <p id="pageEmail">student@example.com</p>
+            <label class="upload-button" for="avatarInput">＋ Add profile image</label>
+            <input id="avatarInput" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+            <button id="removeAvatar" class="remove-avatar" type="button" hidden>Remove image</button>
+          </div>
+        </div>
+        <form class="profile-form" id="profilePageForm">
+          <label>Full name<input id="pageNameInput" type="text" required></label>
+          <label>Email address<input id="pageEmailInput" type="email" readonly></label>
+          <label>University / college<input id="pageUniversityInput" type="text"></label>
+          <label>Course / branch<input id="pageCourseInput" type="text"></label>
+          <label>Semester<input id="pageSemesterInput" type="text"></label>
+          <p class="form-message" id="profilePageMessage" role="status" aria-live="polite"></p>
+          <button class="primary-button" type="submit">Save profile changes</button>
+        </form>
+      </article>
+
+      <div class="profile-side-column">
+        <article class="profile-card progress-card">
+          <div class="section-heading"><div><p class="eyebrow">Progress</p><h2>Your momentum</h2></div><strong id="pageProgressValue">0%</strong></div>
+          <div class="large-progress"><span id="pageProgressBar"></span></div>
+          <p class="progress-caption" id="progressCaption">Complete your profile to personalize your workspace.</p>
+          <div class="metric-grid" id="pageMetrics"></div>
+        </article>
+        <article class="profile-card preferences-card">
+          <div class="section-heading"><div><p class="eyebrow">Account</p><h2>Quick actions</h2></div></div>
+          <a class="account-action" href="index.html"><span>⌂</span><span><strong>Return to dashboard</strong><small>Continue your study session</small></span><b>→</b></a>
+          <button class="account-action logout-action" id="pageLogout" type="button"><span>↪</span><span><strong>Log out</strong><small>End this local session</small></span><b>→</b></button>
+        </article>
+      </div>
+    </section>
+  </main>
+  <script src="profile-page.js"></script>
+</body>
+</html>
